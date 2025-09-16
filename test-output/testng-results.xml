@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-21T00:19:22 IST" name="ExampleSuite" finished-at="2025-08-21T00:19:22 IST" duration-ms="189">
+    <groups>
+      <group name="regression">
+        <method signature="OldTest.test_2()[pri:0, instance:tests.OldTest@1a677343]" name="test_2" class="tests.OldTest"/>
+        <method signature="OldTest.test_3()[pri:0, instance:tests.OldTest@1a677343]" name="test_3" class="tests.OldTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="OldTest.test_1()[pri:0, instance:tests.OldTest@1a677343]" name="test_1" class="tests.OldTest"/>
+        <method signature="OldTest.test_3()[pri:0, instance:tests.OldTest@1a677343]" name="test_3" class="tests.OldTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-08-21T00:19:22 IST" name="TestExampleTwo" finished-at="2025-08-21T00:19:22 IST" duration-ms="86">
+      <class name="tests.OldTest">
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="beforeTest" finished-at="2025-08-21T00:19:22 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="beforeClass" finished-at="2025-08-21T00:19:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeSmokeGroup()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="beforeSmokeGroup" finished-at="2025-08-21T00:19:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSmokeGroup -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="beforeMethod" finished-at="2025-08-21T00:19:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="test_1()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="test_1" finished-at="2025-08-21T00:19:22 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_1 -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="afterMethod" finished-at="2025-08-21T00:19:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeRegressionGroup()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="beforeRegressionGroup" finished-at="2025-08-21T00:19:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeRegressionGroup -->
+        <test-method signature="test_2()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="test_2" finished-at="2025-08-21T00:19:22 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_2 -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="beforeMethod" finished-at="2025-08-21T00:19:22 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="afterMethod" finished-at="2025-08-21T00:19:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="beforeMethod" finished-at="2025-08-21T00:19:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="test_3()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="test_3" finished-at="2025-08-21T00:19:22 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_3 -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="afterMethod" finished-at="2025-08-21T00:19:22 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterRegressionGroup()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="afterRegressionGroup" finished-at="2025-08-21T00:19:22 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterRegressionGroup -->
+        <test-method is-config="true" signature="afterSmokeGroup()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="afterSmokeGroup" finished-at="2025-08-21T00:19:22 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSmokeGroup -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="afterClass" finished-at="2025-08-21T00:19:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="afterTest" finished-at="2025-08-21T00:19:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- tests.OldTest -->
+    </test> <!-- TestExampleTwo -->
+    <test started-at="2025-08-21T00:19:22 IST" name="SmokeTests" finished-at="2025-08-21T00:19:22 IST" duration-ms="1">
+    </test> <!-- SmokeTests -->
+    <test started-at="2025-08-21T00:19:22 IST" name="RegressionTests" finished-at="2025-08-21T00:19:22 IST" duration-ms="1">
+      <class name="tests.OldTest">
+        <test-method is-config="true" signature="beforeSuit()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="beforeSuit" finished-at="2025-08-21T00:19:22 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuit -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:tests.OldTest@1a677343]" started-at="2025-08-21T00:19:22 IST" name="afterSuite" finished-at="2025-08-21T00:19:22 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- tests.OldTest -->
+    </test> <!-- RegressionTests -->
+  </suite> <!-- ExampleSuite -->
+</testng-results>
